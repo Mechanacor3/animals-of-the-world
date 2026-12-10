@@ -1,0 +1,8 @@
+__pycache__/
+*.failed.jsonl
+reports/img/work/
+reports/img/*.log
+reports/paint.log
+local.env
+LOCAL.md
+data/raw/*.log
